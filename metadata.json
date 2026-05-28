@@ -1,0 +1,6 @@
+{
+  "name": "Rama Electric Works",
+  "description": "Premium bilingual website for Rama Electric Works (रामा इलेक्ट्रिक वर्क्स) in Sultanpur with AI Smart Diagnostics, Live Price list and Online Appointment Booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
